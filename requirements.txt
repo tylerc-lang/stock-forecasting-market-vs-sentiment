@@ -1,0 +1,16 @@
+yfinance>=0.2.40
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3
+requests
+feedparser
+beautifulsoup4
+vaderSentiment
+matplotlib
+tabulate
+pytest
+# optional, recommended:
+# pysentiment2              # Loughran-McDonald finance dictionary
+# pandas_market_calendars   # exact NYSE calendar (built-in fallback is included)
+# transformers torch        # FinBERT, enable with: python run_daily.py --finbert

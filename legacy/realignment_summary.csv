@@ -1,0 +1,19 @@
+ticker,file,model,rows,misaligned_targets,intraday_origins,dir_acc_as_recorded,dir_acc_realigned
+NVDA,market,"RandomForest (v1, leaky)",12,11,0,0.5454545454545454,0.25
+NVDA,market,"GradientBoost (v1, leaky)",12,11,0,0.5454545454545454,0.25
+NVDA,market,"AR (v1, leaky)",12,11,0,0.45454545454545453,0.4166666666666667
+NVDA,sentiment,Sentiment v1 mapping,111,4,3,0.45794392523364486,0.46788990825688076
+NVDA,sentiment,Sign of weighted score,111,4,3,,0.4774774774774775
+NVDA,sentiment,Abnormal tone (z vs prior 20),111,4,3,,0.46226415094339623
+NFLX,market,"RandomForest (v1, leaky)",96,82,0,0.5824175824175825,0.5729166666666666
+NFLX,market,"GradientBoost (v1, leaky)",96,82,0,0.5494505494505495,0.5625
+NFLX,market,"AR (v1, leaky)",96,82,0,0.45054945054945056,0.46875
+NFLX,sentiment,Sentiment v1 mapping,114,5,1,0.4727272727272727,0.4690265486725664
+NFLX,sentiment,Sign of weighted score,114,5,1,,0.47368421052631576
+NFLX,sentiment,Abnormal tone (z vs prior 20),114,5,1,,0.5229357798165137
+AMZN,market,"RandomForest (v1, leaky)",101,89,0,0.5416666666666666,0.5247524752475248
+AMZN,market,"GradientBoost (v1, leaky)",101,89,0,0.4791666666666667,0.504950495049505
+AMZN,market,"AR (v1, leaky)",101,89,0,0.4583333333333333,0.4752475247524752
+AMZN,sentiment,Sentiment v1 mapping,110,4,1,0.39622641509433965,0.4090909090909091
+AMZN,sentiment,Sign of weighted score,110,4,1,,0.4090909090909091
+AMZN,sentiment,Abnormal tone (z vs prior 20),110,4,1,,0.49523809523809526
